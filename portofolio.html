@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Proyek- PT Cipta Karya Mandiri</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+      <!-- Header & Navigasi Desktop -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">CiptaKarya</a>
+      
+      <nav class="desktop-nav">
+        <ul>
+          <!-- Pindahkan class="active" sesuai nama file halaman -->
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="layanan.html">Layanan</a></li>
+          <li><a href="portofolio.html" class="active">Portofolio</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="openSidebar" aria-label="Buka Menu">
+        &#9776;
+      </button>
+    </div>
+  </header>
+
+  <!-- Latar Gelap Backdrop -->
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <!-- Sidebar Navigasi (HP & Tablet/iPad) -->
+  <aside class="mobile-sidebar" id="mobileSidebar">
+    <div class="sidebar-header">
+      <span class="logo">CiptaKarya</span>
+      <button type="button" class="sidebar-close" id="closeSidebar" aria-label="Tutup Menu">&times;</button>
+    </div>
+    <nav class="sidebar-nav">
+      <ul>
+        <!-- Pindahkan class="active" sesuai nama file halaman -->
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="portofolio.html" class="active">Portofolio</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-footer">
+      <p>Butuh estimasi biaya bangun atau renovasi?</p>
+      <a href="kontak.html" class="btn btn-full">Konsultasi Gratis</a>
+    </div>
+  </aside>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Portofolio  Proyek  Selesai</h1>
+            <p>Beberapa hasil karya pembangunan dan renovasi yang telah kami selesaikan</p>
+        </div>
+    </div>
+
+  <section>
+    <div class="container">
+      <div class="grid-3">
+        
+        <!-- Kartu 1 -->
+        <div class="card portfolio-card">
+          <div>
+            <div class="portfolio-img-wrapper">
+              <img src="images/img-1.jpg" alt="Rumah Minimalis Modern Sidoarjo" class="portfolio-img">
+            </div>
+            <span class="badge">Bangun Baru</span>
+            <h3>Rumah Minimalis Modern - Sidoarjo</h3>
+            <p><strong>Luas Bangunan:</strong> 140 m² (2 Lantai)<br>
+            <strong>Durasi Pengerjaan:</strong> 5 Bulan</p>
+          </div>
+          <button type="button" class="btn-outline btn-detail"
+            data-title="Rumah Minimalis Modern - Sidoarjo"
+            data-category="Bangun Baru (2 Lantai)"
+            data-area="140 m² (3 Kamar Tidur, 3 Kamar Mandi, Carport)"
+            data-duration="5 Bulan"
+            data-material="Pondasi batu kali & strauss pile, bata ringan AAC, rangka atap baja ringan, lantai granit 60x60."
+            data-cost="Rp 560 Juta - Rp 630 Juta">
+            Lihat Detail Proyek
+          </button>
+        </div>
+
+        <!-- Kartu 2 -->
+        <div class="card portfolio-card">
+          <div>
+            <div class="portfolio-img-wrapper">
+              <img src="images/img-2.jpg" alt="Renovasi Fasad dan Dapur Surabaya" class="portfolio-img">
+            </div>
+            <span class="badge">Renovasi Total</span>
+            <h3>Renovasi Fasad & Area Dapur - Surabaya</h3>
+            <p><strong>Luas Bangunan:</strong> 95 m²<br>
+            <strong>Durasi Pengerjaan:</strong> 2,5 Bulan</p>
+          </div>
+          <button type="button" class="btn-outline btn-detail"
+            data-title="Renovasi Fasad & Area Dapur - Surabaya"
+            data-category="Renovasi Total & Interior"
+            data-area="95 m² (Fasad Depan, Kitchen Set, Ruang Makan)"
+            data-duration="2,5 Bulan"
+            data-material="Kisi-kisi WPC outdoor, batu alam andesit, top table granit hitam, instalasi pipa air bersih baru."
+            data-cost="Rp 210 Juta - Rp 250 Juta">
+            Lihat Detail Proyek
+          </button>
+        </div>
+
+        <!-- Kartu 3 -->
+        <div class="card portfolio-card">
+          <div>
+            <div class="portfolio-img-wrapper">
+              <img src="images/img-3.jpg" alt="Ruko Komersial 2 Pintu Gresik" class="portfolio-img">
+            </div>
+            <span class="badge">Komersial</span>
+            <h3>Ruko Komersial 2 Pintu - Gresik</h3>
+            <p><strong>Luas Bangunan:</strong> 210 m² (3 Lantai)<br>
+            <strong>Durasi Pengerjaan:</strong> 6 Bulan</p>
+          </div>
+          <button type="button" class="btn-outline btn-detail"
+            data-title="Ruko Komersial 2 Pintu - Gresik"
+            data-category="Bangunan Komersial (3 Lantai)"
+            data-area="210 m² (2 Unit Ruko Gandeng, Area Parkir Luas)"
+            data-duration="6 Bulan"
+            data-material="Struktur beton bertulang K-300, rolling door galvalum, instalasi listrik 3 phase, kaca tempered."
+            data-cost="Rp 850 Juta - Rp 950 Juta">
+            Lihat Detail Proyek
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Kotak Pop-Up Modal -->
+  <div class="modal-overlay" id="projectModal">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeModal">&times;</button>
+      <span class="badge" id="modalCategory">Kategori</span>
+      <h2 id="modalTitle" style="color: #1e293b; margin-bottom: 5px;">Judul Proyek</h2>
+      
+      <div class="modal-details">
+        <p><strong>Luas & Ruangan:</strong> <span id="modalArea">-</span></p>
+        <p><strong>Durasi Pengerjaan:</strong> <span id="modalDuration">-</span></p>
+        <p><strong>Spesifikasi Material:</strong> <span id="modalMaterial">-</span></p>
+        <p><strong>Estimasi Anggaran:</strong> <span id="modalCost">-</span></p>
+      </div>
+
+      <a href="kontak.html" class="btn" style="width: 100%; text-align: center;">Konsultasi Proyek Serupa</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 PT Cipta Karya Mandiri. Semua Hak Dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Javascript -->
+  <script src="javascript/script.js"></script>
+  <script src="javascript/sidebar.js"></script>
+</body>
+</html>

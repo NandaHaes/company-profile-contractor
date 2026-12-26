@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hubungi Kami - PT Cipta Karya Mandiri</title>
+
+  <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navigasi Desktop -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">CiptaKarya</a>
+      
+      <nav class="desktop-nav">
+        <ul>
+          <!-- Pindahkan class="active" sesuai nama file halaman -->
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="layanan.html">Layanan</a></li>
+          <li><a href="portofolio.html">Portofolio</a></li>
+          <li><a href="kontak.html" class="active">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="openSidebar" aria-label="Buka Menu">
+        &#9776;
+      </button>
+    </div>
+  </header>
+
+  <!-- Latar Gelap Backdrop -->
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <!-- Sidebar Navigasi (HP & Tablet/iPad) -->
+  <aside class="mobile-sidebar" id="mobileSidebar">
+    <div class="sidebar-header">
+      <span class="logo">CiptaKarya</span>
+      <button type="button" class="sidebar-close" id="closeSidebar" aria-label="Tutup Menu">&times;</button>
+    </div>
+    <nav class="sidebar-nav">
+      <ul>
+        <!-- Pindahkan class="active" sesuai nama file halaman -->
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="portofolio.html">Portofolio</a></li>
+        <li><a href="kontak.html" class="active">Kontak</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-footer">
+      <p>Butuh estimasi biaya bangun atau renovasi?</p>
+      <a href="kontak.html" class="btn btn-full">Konsultasi Gratis</a>
+    </div>
+  </aside>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Hubungi Kami</h1>
+      <p>Konsultasikan rencana pembangunan atau renovasi rumah Anda secara gratis</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="grid-2">
+        
+        <div class="card">
+          <h3>Kantor & Workshop</h3>
+          <p style="margin-top: 10px;"><strong>Alamat:</strong><br>Jl. Raya Taman Pinang Indah Blok B2 No. 14, Sidoarjo, Jawa Timur 61213</p>
+          <p style="margin-top: 15px;"><strong>Jam Operasional:</strong><br>Senin – Sabtu: 08.00 – 17.00 WIB<br>Minggu: Tutup (Kecuali janji survei)</p>
+          <p style="margin-top: 15px;"><strong>Telepon / WhatsApp:</strong><br>0812-3456-7890</p>
+          <a href="https://wa.me/6281234567890" target="_blank" class="btn-wa">Chat Konsultasi via WhatsApp</a>
+        </div>
+
+        <div class="card">
+          <h3>Lokasi Kantor</h3>
+          <p style="margin-bottom: 15px;">Kunjungi kantor kami untuk melihat katalog sampel material bangunan.</p>
+          <!-- Embed Google Maps Dummy Area Sidoarjo -->
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3139.942335845101!2d112.70481577454629!3d-7.456460414518656!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7e14a9bf35343%3A0x3b1e3e6c5aa6520c!2sPerumahan%20Taman%20Pinang%20Indah!5e0!3m2!1sid!2sid!4v1798089419777!5m2!1sid!2sid" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class="map-frame"></iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 PT Cipta Karya Mandiri. Semua Hak Dilindungi.</p>
+        </div>
+    </footer>
+
+
+    <!-- Javascript -->
+    <script src="javascript/script.js"></script>
+    <script src="javascript/sidebar.js"></script>
+</body>
+</html>

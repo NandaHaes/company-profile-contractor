@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan Kami - PT Cipta Karya Mandiri</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+      <!-- Header & Navigasi Desktop -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">CiptaKarya</a>
+      
+      <nav class="desktop-nav">
+        <ul>
+          <!-- Pindahkan class="active" sesuai nama file halaman -->
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="layanan.html" class="active">Layanan</a></li>
+          <li><a href="portofolio.html">Portofolio</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="openSidebar" aria-label="Buka Menu">
+        &#9776;
+      </button>
+    </div>
+  </header>
+
+  <!-- Latar Gelap Backdrop -->
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <!-- Sidebar Navigasi (HP & Tablet/iPad) -->
+  <aside class="mobile-sidebar" id="mobileSidebar">
+    <div class="sidebar-header">
+      <span class="logo">CiptaKarya</span>
+      <button type="button" class="sidebar-close" id="closeSidebar" aria-label="Tutup Menu">&times;</button>
+    </div>
+    <nav class="sidebar-nav">
+      <ul>
+        <!-- Pindahkan class="active" sesuai nama file halaman -->
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="layanan.html" class="active">Layanan</a></li>
+        <li><a href="portofolio.html">Portofolio</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-footer">
+      <p>Butuh estimasi biaya bangun atau renovasi?</p>
+      <a href="kontak.html" class="btn btn-full">Konsultasi Gratis</a>
+    </div>
+  </aside>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Layanan Konstruksi & Renovasi</h1>
+            <p>Solusi pembangunan menyeluruh dari perencanaan desain hingga serah terima kunci.</p>
+        </div>
+    </div>
+
+    <section>
+        <div class="container">
+            <div class="grid-3">
+                <div class="card">
+                    <span class="badge">Konstruksi</span>
+                    <h3>Bangun Rumah dari Nol</h3>
+                    <p>Pembangunan rumah tinggal 1 hingga 3 lantai dengan spesifikasi material berstandar SNI dan pengawasan mandor berpengalaman.</p>
+                </div>
+
+                <div class="card">
+                    <span class="badge">Perbaikan</span>
+                    <h3>Renovasi Total & Sebagian</h3>
+                    <p>Peremajaan fasad depan, penambahan ruang kamar, perbaikan atap bocor, hingga peninggian lantai bangunan.</p> 
+                </div>
+
+                <div class="card">
+                    <span class="badge">Perencanaan</span>
+                    <h3>Desain Arsitektur & RAB</h3>
+                    <p>Pembuatan gambar kerja 2D/3D realistis beserta rincian Rencana Anggaran Biaya agar pengeluaran proyek terkendali.</p>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 40px;">
+                <h3>Alur Kerja Sama Proyek</h3>
+                    <ul class="step-list">
+                        <li><strong>1. Konsultasi Awal :</strong> Diskusi kebutuhan ruang, konsep desain, dan estimasi budget via WhatsApp atau kantor.</li>
+                        <li><strong>2. Survei Lokasi Gratis :</strong> Tim teknis kami mengukur lahan dan mengecek kondisi bangunan eksisting.</li>
+                        <li><strong>3. Penawaran & RAB :</strong> Penyusunan rincian biaya material dan jasa secara transparan sebelum kontrak ditandatangani.</li>
+                        <li><strong>4. Pelaksanaan & Garansi :</strong> Pengerjaan tepat waktu dengan laporan progres mingguan hingga serah terima.</li>
+                    </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 PT Cipta Karya Mandiri. Semua Hak Dilindungi</p>
+        </div>
+    </footer>
+
+    <!-- Javascript -->
+    <script src="javascript/script.js"></script>
+    <script src="javascript/sidebar.js"></script>
+</body>
+</html>

@@ -1,0 +1,529 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins';
+}
+
+html {
+    scrollbar-gutter: stable;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Header */
+header {
+    background-color: #1e293b;
+    color: #fff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #f59e0b;
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover, nav a.active {
+    color: #f59e0b;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #0f172a;
+    color: #fff;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #cbd5e1;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #f59e0b;
+    color: #0f172a;
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Section Umum & Grid Card */
+section {
+    padding: 60px 0;
+}
+
+.section-title  {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 1.8rem;
+    color: #1e293b;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+}
+
+/* Footer */
+footer {
+    background-color: #1e293b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: auto;
+}
+
+/* Layanan, Portofolio, Kontak */
+.page-header {
+    background-color: #0f172a;
+    color: #fff;
+    padding: 50px 0;
+    text-align: center;
+    border-top: 1px solid #334155;
+}
+
+.page-header h1 {
+    color: #cbd5e1;
+}
+
+.page-header p {
+    color: #cbd5e1;
+}
+
+/* Grid 2 - Contact */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* Efek Interaktif Kartu Portofolio */
+.portfolio-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden; /* Menjaga gambar tidak meluber saat di-zoom */
+}
+
+.portfolio-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.14);
+}
+
+.portfolio-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Efek Zoom Halus pada Gambar saat Kartu di-Hover */
+.portfolio-img-wrapper {
+  overflow: hidden;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.portfolio-img-wrapper .portfolio-img {
+  margin-bottom: 0;
+  transition: transform 0.4s ease;
+}
+
+.portfolio-card:hover .portfolio-img {
+  transform: scale(1.06);
+}
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15,23,42,0.75);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-overlay.show {
+    display: flex;
+}
+
+.modal-box {
+    background-color: #fff;
+    width: 100%;
+    max-width: 550px;
+    border-radius: 8px;
+    padding: 25px;
+    position: relative;
+    box-shadow: 0  15px 30px rgba(0,0,0,0.25);
+    animation: modalFadeIn 0.25s ease;
+}
+
+@keyframes modalFadeIn {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #64748b;
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+.modal-close:hover {
+  color: #0f172a;
+}
+
+.modal-details {
+  margin: 15px 0 20px;
+  padding: 15px;
+  background-color: #f8fafc;
+  border-left: 4px solid #f59e0b;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+.modal-details p {
+  margin-bottom: 8px;
+}
+
+.modal-details p:last-child {
+  margin-bottom: 0;
+}
+
+/* Memastikan tombol <button> tampil identik dengan link <a> */
+button.btn-outline {
+  width: 100%;
+  background-color: transparent;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button.btn-outline:hover {
+  background-color: #1e293b;
+  color: #fff;
+}
+
+/* Tombol Detail / Aksi di Bawah Kartu */
+.btn-outline {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 9px 16px;
+  border: 1.5px solid #1e293b;
+  color: #1e293b;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-align: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-outline:hover {
+  background-color: #1e293b;
+  color: #fff;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #fef3c7;
+    color: #b45309;
+    padding: 4px 10px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Daftar Alur Kerja - Layanan */
+.step-list {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.step-list li {
+    margin-bottom: 12px;
+    padding-left: 15px;
+    border-left: 3px solid #f59e0b;
+}
+
+/* Tombol Whatsapp Hijau */
+.btn-wa {
+    display: inline-block;
+    background-color: #16a34a;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.btn-wa:hover {
+    transition: 0.3s ease;
+    background-color: #15803d;
+}
+
+.map-frame {
+    width: 100%;
+    height: 220px;
+    border: 0;
+    border-radius: 6px;
+    display: block;
+}
+
+/* =========================================
+   GAYA SIDEBAR & TOMBOL HAMBURGER (SEMUA HALAMAN)
+   ========================================= */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 1.5px solid #475569;
+  color: #fff;
+  font-size: 1.4rem;
+  padding: 4px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.menu-toggle:hover {
+  border-color: #f59e0b;
+  color: #f59e0b;
+}
+
+.sidebar-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.65);
+  z-index: 190;
+}
+
+.sidebar-backdrop.show {
+  display: block;
+}
+
+.mobile-sidebar {
+  position: fixed;
+  top: 0;
+  right: -290px;
+  width: 280px;
+  height: 100%;
+  background-color: #1e293b;
+  color: #fff;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  transition: right 0.3s ease;
+  box-shadow: -5px 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.mobile-sidebar.open {
+  right: 0;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #334155;
+}
+
+.sidebar-close {
+  background: none;
+  border: none;
+  color: #cbd5e1;
+  font-size: 1.8rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.sidebar-close:hover {
+  color: #f59e0b;
+}
+
+.sidebar-nav {
+  margin-top: 20px;
+  flex-grow: 1;
+}
+
+.sidebar-nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-nav a {
+  display: block;
+  padding: 12px 15px;
+  color: #e2e8f0;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav a.active {
+  background-color: #0f172a;
+  color: #f59e0b;
+}
+
+.sidebar-footer {
+  padding-top: 15px;
+  border-top: 1px solid #334155;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+}
+
+.sidebar-footer p {
+  margin-bottom: 12px;
+}
+
+.btn-full {
+  width: 100%;
+  text-align: center;
+}
+
+/* =========================================
+   MEDIA QUERIES: PC, LAPTOP, TABLET/IPAD, HP
+   ========================================= */
+
+/* 1. PC / Monitor Besar (1367px ke atas) */
+@media (min-width: 1367px) {
+  .container {
+    max-width: 1280px;
+  }
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+}
+
+/* 2. Laptop Standar (1025px - 1366px) */
+@media (min-width: 1025px) and (max-width: 1366px) {
+  .container {
+    max-width: 1080px;
+  }
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+}
+
+/* 3. Tablet & iPad (601px - 1024px) */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .desktop-nav {
+    display: none;
+  }
+  .menu-toggle {
+    display: block;
+  }
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .page-header {
+    padding: 40px 0;
+  }
+  .page-header h1 {
+    font-size: 1.8rem;
+  }
+}
+
+/* 4. HP / Smartphone (Maksimal 600px) */
+@media (max-width: 600px) {
+  .desktop-nav {
+    display: none;
+  }
+  .menu-toggle {
+    display: block;
+  }
+  .grid-3,
+  .grid-2 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  section {
+    padding: 40px 0;
+  }
+  .hero {
+    padding: 60px 0;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+  .page-header {
+    padding: 35px 0;
+  }
+  .page-header h1 {
+    font-size: 1.5rem;
+  }
+}
